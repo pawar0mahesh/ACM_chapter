@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f9fafc;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+:root {
+  --primary: #0f2b3d;
+  --primary-light: #1e4a6e;
+  --accent: #f59e0b;
+  --accent-dark: #d97706;
+  --gray-light: #f1f5f9;
+  --gray-border: #e2e8f0;
+  --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.05);
+  --shadow-md: 0 10px 15px -3px rgba(0,0,0,0.08);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title:after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 4px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--primary);
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn:hover {
+  background: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+.card {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: 0.25s ease;
+  overflow: hidden;
+  border: 1px solid var(--gray-border);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.team-grid, .events-grid, .member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.profile-card {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  background: var(--gray-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 2.5rem;
+  color: var(--primary);
+  border: 3px solid var(--accent);
+}
+
+.social-links a {
+  margin: 0 0.5rem;
+  color: #4b5563;
+  transition: 0.2s;
+  font-size: 1.2rem;
+  display: inline-block;
+}
+
+.social-links a:hover {
+  color: var(--accent);
+}
+
+.event-card {
+  padding: 1.2rem;
+}
+
+.event-img {
+  height: 200px;
+  overflow: hidden;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.event-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover .event-img img {
+  transform: scale(1.05);
+}
+
+.badge {
+  background: var(--accent);
+  color: #1e293b;
+  padding: 0.2rem 0.8rem;
+  border-radius: 40px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+
+.contact-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--gray-border);
+  border-radius: 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.contact-info {
+  background: var(--gray-light);
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+}
+
+.flex-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.highlight-event {
+  background: linear-gradient(135deg, #0f2b3d 0%, #1e4a6e 100%);
+  color: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .flex-contact {
+    grid-template-columns: 1fr;
+  }
+  .section-title {
+    font-size: 1.7rem;
+  }
+  section {
+    padding: 2.5rem 0;
+  }
+  .container {
+    padding: 0 1rem;
+  }
+}
+
+.footer {
+  background: var(--primary);
+  color: #cbd5e1;
+  padding: 2rem 0;
+  text-align: center;
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+}
+
+.avatar i {
+  font-size: 100px;
+  color: var(--accent);
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
